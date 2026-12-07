@@ -1,4 +1,6 @@
 
+import "./category.css";
+
 const categories = [
   {
     id: 1,
