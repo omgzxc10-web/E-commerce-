@@ -1,0 +1,105 @@
+
+.spotlight {
+  width: 100%;
+  padding: 60px 6%;
+}
+
+.spotlight-image {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 10, 15, 0.95) 0%,
+      rgba(10, 10, 15, 0.55) 45%,
+      rgba(10, 10, 15, 0.05) 100%
+    ),
+    url("https://images.unsplash.com/photo-1593640408182-31c70c8268f5")
+    center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.spotlight-overlay {
+  padding: 60px;
+  max-width: 600px;
+  color: #fff;
+}
+
+.spotlight-label {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #b58aff;
+  margin-bottom: 25px;
+}
+
+.spotlight-overlay h2 {
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 0.98;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin: 0 0 25px;
+}
+
+.spotlight-overlay p {
+  max-width: 390px;
+  color: #c4c4cc;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.spotlight-button {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 23px;
+
+  background: #8b5cf6;
+  color: #fff;
+  border: none;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.spotlight-button:hover {
+  background: #a855f7;
+  transform: translateY(-2px);
+}
+
+.spotlight-button span {
+  font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .spotlight {
+    padding: 35px 5%;
+  }
+
+  .spotlight-image {
+    min-height: 460px;
+    background-position: 60% center;
+  }
+
+  .spotlight-overlay {
+    padding: 30px 24px;
+  }
+
+  .spotlight-overlay h2 {
+    font-size: 44px;
+  }
+
+  .spotlight-overlay p {
+    font-size: 14px;
+  }
+}

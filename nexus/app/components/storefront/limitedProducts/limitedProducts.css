@@ -92,7 +92,7 @@ section:has(> .limited-grid) > h2::after {
   font-weight: 600;
   line-height: 1.5;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+
 }
 
 .limited-card > p {

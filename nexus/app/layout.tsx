@@ -1,6 +1,6 @@
 import "./globals.css";
 import Navbar from "./navbar/navbar";
-import Hero from "./components/storefront/Hero/hero";
+import Footer from "./Footer/Footer";
 
 export default function RootLayout({
   children,
@@ -13,6 +13,7 @@ export default function RootLayout({
         <Navbar />
         {children}
       </body>
+        <Footer />
     </html>
   );
 }
